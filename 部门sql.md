@@ -1,4 +1,4 @@
-```
+```sql
 CREATE  TABLE department(
 id INT(11) PRIMARY KEY  NOT NULL AUTO_INCREMENT,
 dpt_num INT(11) NOT NULL  COMMENT '部门编号',
