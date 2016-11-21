@@ -5,3 +5,5 @@ CREATE  TABLE  emp_dep(
   is_delete TINYINT(1) DEFAULT '0' COMMENT '0存在1被删除',
   create_time DATETIME NOT NULL  COMMENT '创建时间'
 );
+
+CREATE UNIQUE INDEX emp_dep_user_name_uidex ON emp_dep(user_name);
