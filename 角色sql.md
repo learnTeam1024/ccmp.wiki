@@ -7,5 +7,6 @@ CREATE  TABLE role(
   is_delete INT DEFAULT '0'  NOT NULL  COMMENT '0存在1删除',
   create_time DATETIME NOT NULL  COMMENT '创建时间'
 );
-```
+
 CREATE  UNIQUE  INDEX role_id_uidex ON department(id);
+```
