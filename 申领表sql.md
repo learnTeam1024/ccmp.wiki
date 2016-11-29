@@ -1,3 +1,4 @@
+```sql
 CREATE TABLE approve(
   id int (11) PRIMARY KEY  not NULL AUTO_INCREMENT,
   people_name VARCHAR(20) NOT NULL  COMMENT '申请人名字',
@@ -11,3 +12,4 @@ CREATE TABLE approve(
   all_check VARCHAR(32) DEFAULT  ''    COMMENT '总进度',
   create_time DATETIME  NOT NULL  COMMENT '申请时间'
 );
+```
